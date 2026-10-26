@@ -38,6 +38,22 @@ This research helped our team move from the broad topic of “CCTV privacy” to
 | Prototype development | Contributing to prototype refinement, including the history section |
 | Project communication | Creating the project promotional page and working on QR-code materials |
 
+## Why this project matters
+
+Our project asks how home CCTV users can understand and manage what happens to their camera data. The design problem extends beyond displaying a privacy policy: users need to find relevant information, interpret access and storage conditions, and connect that understanding to available controls.
+
+For me, this became a research question about the relationship between **privacy information and practical action**. My work investigated those concerns through literature, interviews, product comparisons, and formative testing, then contributed to the prototype, report, and promotional material.
+
+## What I contributed and how
+
+| Contribution | How I approached it | Why it mattered |
+| --- | --- | --- |
+| Research and problem framing | Reviewed literature and product information; contributed to stakeholders, interviews, and findings. | Establish a more focused problem with supporting evidence. |
+| Privacy labels and testing | Worked with privacy parameters, A/B/C concepts, and multiple tests. | Investigate whether people could interpret the information rather than only say they liked its appearance. |
+| Prototype development | Contributed to parts of the prototype, including Access History. | Connect information about privacy with records and available actions. |
+| Report integration | Took responsibility for the final organisation and integration of most reports. | Make the relationship between the problem, evidence, and proposed design readable. |
+| Promotional page | Created the project promotional page and worked on QR-code materials. | Introduce AIRIS clearly and direct readers towards the demonstration. |
+
 ## My Research Journey
 
 The project began with a broad interest in home CCTV privacy. Through literature research, stakeholder analysis, and user interviews, I gradually identified more specific concerns around data flow, manufacturer access, user control, and privacy transparency.
@@ -63,15 +79,16 @@ flowchart LR
 
 ## Portfolio Overview
 
-The weekly record is available below. The remaining sections outline detailed pages to be developed.
+The contribution pages below explain the purpose, method, evidence, and limits of each area of work. The weekly record provides the chronological context.
 
-| Section | What it will document |
+| Page | Focus |
 | --- | --- |
-| **[Weekly Research & Reflection](Weekly-Research-and-Reflection)** | Research activities, individual contributions, tutor feedback, and changes in my understanding over time. |
-| **Understanding What the Real Privacy Problem Was** | How literature, stakeholder analysis, and interviews helped narrow the problem from general CCTV privacy to specific concerns about data practices. |
-| **From Research to Design** | How product and policy comparisons informed privacy parameters, prototype concepts, and testing methods. |
-| **Overall Reflection** | What I learned about research, evidence, collaboration, and the limits of our design approach. |
-| **AI Acknowledgement** | A transparent account of the AI assistance used in preparing this portfolio, with its scope and verification described. |
+| [Research and Problem Framing](Research-and-Problem-Framing) | Why the problem narrowed from general CCTV privacy to understandable information and practical control. |
+| [Privacy Labels and User Testing](Privacy-Labels-and-User-Testing) | Parameters, A/B/C concepts, testing methods, and the limits of the available evidence. |
+| [Access History Prototype](Access-History-Prototype) | My prototype contribution, illustrated with a sample access record and the connection to permissions. |
+| [Report Integration and Project Communication](Report-Integration-and-Project-Communication) | My responsibility for report organisation and the AIRIS promotional page. |
+| [Critical Reflection and AI Use](Critical-Reflection-and-AI-Use) | Learning, limitations, future improvements, and a critical acknowledgement of AI assistance. |
+| [Weekly Research & Reflection](Weekly-Research-and-Reflection) | Activities and feedback from Weeks 4–13. |
 
 ## Overall Reflection
 
