@@ -22,11 +22,7 @@ This portfolio focuses on my own contributions within the team project. It disti
 
 ## Project Abstract
 
-Our project explores privacy and transparency in home CCTV systems. We investigate how users understand what happens to their video data, including **where it is stored, who can access it, and how much control they have over their privacy settings**. Our aim is to make complex privacy information easier for users to understand and compare.
-
-I helped develop the stakeholder map and interview questions, conducted interviews, analysed interview findings, and identified concerns around data flow, manufacturer access, trust, and user control. I also reviewed academic literature, privacy policies, and existing CCTV products to strengthen the evidence behind our design decisions.
-
-This research helped our team move from the broad topic of “CCTV privacy” towards more specific, evidence-supported problems. It also informed the development of our privacy parameters, prototype concepts, and testing methods.
+I am Yining Zhu, an Interaction Design student working with Team ANN on privacy and transparency in home CCTV systems. This portfolio examines how users understand **storage, access, and available privacy controls**, and how that understanding can inform an interface. My contributions include literature and product research, stakeholder and interview work, findings analysis, multiple tests, parts of the prototype including Access History, the final organisation and integration of most reports, and the AIRIS promotional page. The pages connect these contributions to their purpose, methods, supporting evidence, and limitations, while distinguishing my role from shared team outcomes.
 
 | Project focus | My contribution |
 | --- | --- |
@@ -96,12 +92,12 @@ My research journey shows how the project moved from a broad privacy topic towar
 
 Tutor feedback encouraged me to recognise gaps in our evidence and return to research. This helped me see research as an ongoing part of design, rather than a stage completed before prototyping.
 
-*A fuller reflection, including specific examples and limitations, will be developed on the detailed reflection page.*
+[Read the critical reflection and AI-use review draft](Critical-Reflection-and-AI-Use).
 
 ---
 
 ## AI Acknowledgement
 
-Generative AI assisted with restructuring and editing the wording of this homepage and formatting it for GitHub Wiki, based on my existing draft. Research claims and descriptions of my contribution are drawn from that draft. A fuller acknowledgement of AI use across the project will be added once its scope has been confirmed.
+OpenAI Codex / ChatGPT assisted with translation, organisation, drafting, source-based examples, and GitHub Wiki publishing. Personal reflections remain review drafts. The [AI-use page](Critical-Reflection-and-AI-Use) explains the known assistance and the project-wide details still to confirm.
 
 [Back to top](#yining-zhu--portfolio)
