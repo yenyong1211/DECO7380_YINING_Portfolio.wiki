@@ -16,7 +16,7 @@ Welcome to my personal portfolio. This Wiki documents my individual research con
 
 My name is **Yining Zhu**, and I am an Interaction Design student in DECO7380 Design Computing Studio 3.
 
-During this semester, I worked as part of **Team ANN**, exploring privacy and transparency in home CCTV systems. My main contribution was **user research and evidence building**: understanding users' concerns, examining how CCTV data practices are communicated, and connecting research findings to design decisions.
+During this semester, I worked as part of **Team ANN**, exploring privacy and transparency in home CCTV systems. My contributions included **user research, evidence building, multiple rounds of testing, report integration, prototype development, and project communication**. I took responsibility for the final organisation and integration of most reports, contributed to parts of the prototype, and created the project promotional page.
 
 This portfolio focuses on my own contributions within the team project. It distinguishes the research I contributed from the broader design work developed collaboratively by the team.
 
@@ -33,7 +33,10 @@ This research helped our team move from the broad topic of “CCTV privacy” to
 | Understanding users and stakeholders | Contributing to stakeholder mapping, interview questions, interviews, and analysis |
 | Making data practices visible | Investigating data flow, manufacturer access, trust, and user control |
 | Strengthening the evidence base | Reviewing literature, privacy policies, and existing CCTV products |
-| Connecting research to design | Helping inform privacy parameters, prototype concepts, and testing methods |
+| Testing and design iteration | Carrying out multiple tests and helping inform privacy parameters and prototype development |
+| Report integration | Taking responsibility for the final organisation and integration of most reports |
+| Prototype development | Contributing to prototype refinement, including the history section |
+| Project communication | Creating the project promotional page and working on QR-code materials |
 
 ## My Research Journey
 
@@ -60,11 +63,11 @@ flowchart LR
 
 ## Portfolio Overview
 
-The sections below outline the portfolio's planned structure. Detailed pages will be developed after this homepage review.
+The weekly record is available below. The remaining sections outline detailed pages to be developed.
 
 | Section | What it will document |
 | --- | --- |
-| **Weekly Research & Reflection** | Research activities, individual contributions, tutor feedback, and changes in my understanding over time. |
+| **[Weekly Research & Reflection](Weekly-Research-and-Reflection)** | Research activities, individual contributions, tutor feedback, and changes in my understanding over time. |
 | **Understanding What the Real Privacy Problem Was** | How literature, stakeholder analysis, and interviews helped narrow the problem from general CCTV privacy to specific concerns about data practices. |
 | **From Research to Design** | How product and policy comparisons informed privacy parameters, prototype concepts, and testing methods. |
 | **Overall Reflection** | What I learned about research, evidence, collaboration, and the limits of our design approach. |
