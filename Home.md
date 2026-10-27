@@ -8,7 +8,7 @@
 
 Welcome to my personal portfolio. This Wiki documents my individual research contributions, how my understanding of CCTV privacy developed, and how research informed our team's design direction.
 
-[About Me](#about-me) · [Project Abstract](#project-abstract) · [My Research Journey](#my-research-journey) · [Portfolio Overview](#portfolio-overview) · [Overall Reflection](#overall-reflection)
+[About Me](#about-me) · [Portfolio Abstract](#portfolio-abstract) · [My Research Journey](#my-research-journey) · [Portfolio Overview](#portfolio-overview) · [Overall Reflection](#overall-reflection)
 
 ---
 
@@ -20,11 +20,9 @@ During this semester, I worked as part of **Team ANN**, exploring privacy and tr
 
 This portfolio focuses on my own contributions within the team project. It distinguishes the research I contributed from the broader design work developed collaboratively by the team.
 
-## Project Abstract
+## Portfolio Abstract
 
-**AIRIS** is a student design project by Team ANN that explores privacy and transparency in home CCTV systems. It focuses on helping users understand where recordings are stored, who can access them, and which privacy controls are available.
-
-The project combines privacy labels for comparing product information with an interactive prototype that explores visual privacy explanations, shared-viewer controls, and Access History. Its aim is to connect understandable privacy information with practical ways to review and manage camera access. The prototype uses demo data and simulated controls to communicate the proposed interactions.
+This portfolio documents my individual contribution to Team ANN's AIRIS project in DECO7380, which explored privacy and transparency in home CCTV systems. It traces how my work developed from literature and user research into privacy-label testing, prototype development, report integration, and project communication. Through selected examples, I explain what I contributed, how I approached the work, and why particular research and design decisions mattered. The portfolio also examines how tutor feedback and research evidence helped refine our direction, reflects on the limitations of my work, and identifies what I would improve in future projects. Its central theme is learning to connect users' privacy concerns with evidence-supported design decisions.
 
 ## Why this project matters
 
