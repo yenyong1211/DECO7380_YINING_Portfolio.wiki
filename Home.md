@@ -22,17 +22,9 @@ This portfolio focuses on my own contributions within the team project. It disti
 
 ## Project Abstract
 
-I am Yining Zhu, an Interaction Design student working with Team ANN on privacy and transparency in home CCTV systems. This portfolio examines how users understand **storage, access, and available privacy controls**, and how that understanding can inform an interface. My contributions include literature and product research, stakeholder and interview work, findings analysis, multiple tests, parts of the prototype including Access History, the final organisation and integration of most reports, and the AIRIS promotional page. The pages connect these contributions to their purpose, methods, supporting evidence, and limitations, while distinguishing my role from shared team outcomes.
+**AIRIS** is a student design project by Team ANN that explores privacy and transparency in home CCTV systems. It focuses on helping users understand where recordings are stored, who can access them, and which privacy controls are available.
 
-| Project focus | My contribution |
-| --- | --- |
-| Understanding users and stakeholders | Contributing to stakeholder mapping, interview questions, interviews, and analysis |
-| Making data practices visible | Investigating data flow, manufacturer access, trust, and user control |
-| Strengthening the evidence base | Reviewing literature, privacy policies, and existing CCTV products |
-| Testing and design iteration | Carrying out multiple tests and helping inform privacy parameters and prototype development |
-| Report integration | Taking responsibility for the final organisation and integration of most reports |
-| Prototype development | Contributing to prototype refinement, including the history section |
-| Project communication | Creating the project promotional page and working on QR-code materials |
+The project combines privacy labels for comparing product information with an interactive prototype that explores visual privacy explanations, shared-viewer controls, and Access History. Its aim is to connect understandable privacy information with practical ways to review and manage camera access. The prototype uses demo data and simulated controls to communicate the proposed interactions.
 
 ## Why this project matters
 
