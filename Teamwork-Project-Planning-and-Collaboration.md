@@ -92,3 +92,20 @@ There is no supplied evidence of a particular conflict-resolution strategy, form
 ## Reflection on the Process
 
 A future improvement would be to assign an evidence owner and version identifier to each major claim and artefact. This is a proposal for improving the process, not a method claimed to have been used this semester. It could reduce the amount of reconciliation needed when assembling the final report and make individual contributions easier to trace.
+
+## Week 5 Poster Presentation: Feedback and Planning Implications
+
+The tutor's written feedback concerned both the report and the verbal explanation accompanying our poster. The following table records that feedback and the response it calls for. It distinguishes a required improvement from evidence that the improvement was completed.
+
+| Feedback | Implication for our work | Response status |
+| --- | --- | --- |
+| Too few peer-reviewed sources were appropriately acknowledged. | Link key claims to relevant academic sources and proofread references. | Later weekly notes record further literature work; each claim still needs its source checked. |
+| Research-method rationale was limited. | Explain why interviews and tests suited the question and consider comparable HCI methods. | A rationale must accompany the method description. |
+| Stakeholder coverage was incomplete. | Identify knowledge gaps and how remaining stakeholders or appropriate experts could be approached. | Further interviews are recorded; they do not automatically close every stakeholder gap. |
+| Proposed concepts needed support from data. | Trace features to findings and explain why they matter. | The Research and Prototyping page makes these relationships explicit. |
+| Ethics had weak links to literature and interviews. | Explain ethical choices with relevant evidence and acknowledge limits. | The Ethical Considerations page develops this discussion. |
+| Tasks and allocation in the plan seemed arbitrary. | State the purpose, dependency, and responsible team member for each task. | A proposed improvement; no formal planning procedure is claimed without records. |
+| AI's analytical role needed clarification. | Preserve individual analysis and explain what AI did, beyond checking its output. | The AI-use account still needs confirmation against actual practice. |
+| Verbal explanation and Q&A participation needed improvement. | Rehearse the user-impact narrative and prepare each member for specific topics. | Tutor recommendation; completed rehearsal or Q&A changes are not documented. |
+
+The report was described as well structured and formatted overall, but referencing consistency still required attention. This distinction matters to my integration role: readable formatting is useful, but it is separate from the quality of the analysis and justification.
