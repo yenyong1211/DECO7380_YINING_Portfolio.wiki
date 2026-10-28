@@ -4,7 +4,17 @@
 
 # Weekly Studio Reflections
 
-This page follows my work and learning from Weeks 4–13. Each week contains three short paragraphs: the work, the developing understanding or feedback, and the reflection or next step. Reflective wording remains a draft for my review. Detailed artefacts and methods are on the thematic pages.
+This page follows my work and learning from Weeks 2–13. Each week contains three short paragraphs: the work, the developing understanding or feedback, and the reflection or next step. Reflective wording remains a draft for my review. Detailed artefacts and methods are on the thematic pages.
+
+## Weeks 2–3: Exploring Topics and Forming the Team
+
+**Work.** We formed our project team, discussed our interests, and reviewed the themes introduced in class. I participated in comparing water saving, light pollution, CCTV transparency, and microbial ecology, considering the problem, potential users, and opportunities for further research. We eventually selected home CCTV privacy and transparency. The whiteboard photograph records the directions considered during this discussion.
+
+**Discussion and feedback.** During the Week 2 studio, our tutor described feeling safer because of the CCTV she had seen on roads in China, while also recognising privacy concerns. This discussion helped us consider the tension between safety and privacy. It was an initial perspective that helped frame our questions, rather than research evidence about home CCTV users.
+
+**Reflection.** I was particularly interested in microbial ecology, but the other team members were less familiar with the area, which contributed to our decision not to pursue it. I learned to consider the team's shared knowledge, research capacity, and opportunities for everyone to contribute alongside my own interests. If choosing a topic again, I would make those criteria explicit so that the decision was easier to explain.
+
+*Figure: Team whiteboard from the early topic discussion, showing the alternative directions considered before selecting CCTV transparency. Photograph to be added.*
 
 ## Week 4: Establishing the Direction
 
