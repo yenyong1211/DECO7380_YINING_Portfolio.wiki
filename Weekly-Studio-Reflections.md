@@ -16,21 +16,21 @@ This page follows my work and learning from Weeks 2–13. Each week contains thr
 
 *Figure: Team whiteboard showing alternative project directions before the selection of CCTV transparency. Photograph to be added.*
 
-## Week 4: Establishing a Researchable Direction
+## Week 4: Literature Reading and Interviews
 
-**Work and difficulty.** I participated in developing the topic, researched its background, searched for and read literature, helped identify stakeholders, and contributed to interviews and initial findings. Although we had selected CCTV privacy, the scope remained broad. Storage, data flow, manufacturer access, household sharing, and user control could each lead to a different project. We were still working out what we should design, while concerns remained about whether enough relevant evidence could be found.
+**Work.** I read literature related to home CCTV privacy, wrote interview questions, and conducted five interviews.
 
-**Response and developing understanding.** I contributed to building the evidence through literature and interviews rather than treating privacy as one general issue. These activities provided different perspectives: academic sources offered concepts and previous findings, while interviews helped us investigate users' experiences and understanding. The task became deciding which concerns were connected and which could be examined within our available time. Finding material was progress, but its relevance to the particular problem still needed explanation.
+**Research process.** These activities brought together published research and participants' accounts for the early investigation. The literature records, interview-question document, and anonymised interview records can provide evidence of my work.
 
-**Reflection.** The early difficulty showed me that selecting a topic is different from identifying a focused problem. Searching broadly can generate more possible directions without resolving which one matters. I would improve this stage by keeping a short record of each candidate problem, the evidence available, the affected users, and the unanswered questions. That would help the team decide what to investigate next and make the later narrowing process more explicit.
+**Reflection.** Reviewing the question guide alongside the interview records can help me assess which questions encouraged detailed accounts and which I would revise. Supporting screenshots or GitHub links will be added after the evidence is uploaded.
 
-## Week 5: Literature Reading and Interviews
+## Week 5: Organising Findings and Writing the Report
 
-**Work.** I read literature related to home CCTV privacy, wrote interview questions, and conducted five interviews. These activities formed my contribution to the early user research.
+**Work.** I organised the interview findings and worked on writing the report.
 
-**Research process.** My work involved exploring the topic through both published research and participants' accounts. The literature I read, interview-question document, and anonymised interview records can provide evidence of this process.
+**Research process.** This stage involved bringing the interview material into a form that could be explained in the report. The findings document and report versions can show this part of my contribution.
 
-**Reflection.** A point I want to examine is how well my questions explored participants' experiences without suggesting an answer. Comparing the question guide with the interview records will help me identify which questions produced useful detail and which I would revise. Supporting screenshots or GitHub links will be added once the evidence is uploaded.
+**Reflection.** An important point to review is whether each finding can be traced to the interview evidence. I will use the findings and report records to explain how I organised the material and distinguish my interpretation from participants' statements.
 
 ## Week 6: Narrowing the Scope
 
