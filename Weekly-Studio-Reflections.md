@@ -1,4 +1,4 @@
-[Home](Home) · [Weekly Studio Reflections](Weekly-Studio-Reflections) · [Research and Prototyping](Research-and-Prototyping) · [Teamwork, Project Planning, and Collaboration](Teamwork-Project-Planning-and-Collaboration) · [AI Use](AI-Use) · [Ethical Considerations](Ethical-Considerations)
+[Home](Home) · [Weekly Studio Reflections](Weekly-Studio-Reflections) · [User Research](User-Research) · [Prototyping and Testing](Prototyping-and-Testing) · [Teamwork, Project Planning, and Collaboration](Teamwork-Project-Planning-and-Collaboration) · [AI Use](AI-Use) · [Ethical Considerations](Ethical-Considerations)
 
 ---
 
@@ -82,7 +82,7 @@ This page follows my work and learning from Weeks 2–13. Each week contains thr
 
 ## Week 12: Refining the Prototype
 
-**Work.** I continued improving the prototype. The Prototyping section of the combined research page presents the Access History and viewing-permission flow in more detail.
+**Work.** I continued improving the prototype. The Prototyping and Testing page presents the Access History and viewing-permission flow in more detail.
 
 **Developing understanding.** Refinement involved making the interaction concrete: inspecting a visit, understanding what it referred to, and reviewing the relevant permission. A completed screen alone did not show that a user could interpret those relationships independently.
 
