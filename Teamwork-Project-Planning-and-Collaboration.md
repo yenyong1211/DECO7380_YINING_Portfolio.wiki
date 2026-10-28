@@ -1,8 +1,8 @@
-[Home](Home) · [Research](Research-and-Problem-Framing) · [Testing](Privacy-Labels-and-User-Testing) · [Prototype](Access-History-Prototype) · [Reports & Communication](Report-Integration-and-Project-Communication) · [Reflection & AI](Critical-Reflection-and-AI-Use) · [Weekly Record](Weekly-Research-and-Reflection)
+[Home](Home) · [Weekly Studio Reflections](Weekly-Studio-Reflections) · [User Research](User-Research) · [Prototyping](Prototyping) · [Teamwork, Project Planning, and Collaboration](Teamwork-Project-Planning-and-Collaboration) · [AI Use](AI-Use) · [Ethical Considerations](Ethical-Considerations)
 
 ---
 
-# Report Integration and Project Communication
+# Teamwork, Project Planning, and Collaboration
 
 *Bringing the research, prototype, and project narrative together.*
 
@@ -69,3 +69,26 @@ For the promotional page, the challenge was to be concise while preserving the b
 **Reviewed artefacts:** report revision note; final report text; AIRIS feature-copy and design-note files; white and blue promotional concepts.
 
 **To attach:** a report before-and-after excerpt with my edits identified, one promotional spread, and a verified QR destination. These would strengthen evidence of my role and the final output without exposing raw interview records.
+
+## Planning Around the Research and Design Work
+
+My weekly record shows several connected workstreams: research in Weeks 4–7, parameter and testing development around Week 8, report and test work in Week 9, evidence revision after Week 10 feedback, history work in Week 11, prototype refinement in Week 12, and reporting and promotional material in Week 13. This is a retrospective account of the recorded work, not evidence of a formal project schedule created in advance.
+
+The dependencies between these tasks mattered. Findings needed to be organised before they could justify parameters; tests needed identifiable versions; report descriptions needed to match the current prototype. My final report integration role helped bring these materials together for readers.
+
+## Collaboration and Individual Responsibility
+
+The project was collaborative. My confirmed responsibilities include final organisation and integration of most reports, multiple tests, parts of the prototype, and the promotional page. The team developed the wider proposal and shared artefacts. I should identify the specific section, version, or change when discussing my role instead of claiming ownership of every element in a compiled report.
+
+There is no supplied evidence of a particular conflict-resolution strategy, formal leadership appointment, or named planning tool. These should not be added simply to make the collaboration account appear fuller. Meeting notes, division-of-work records, and revision history would be better evidence of how decisions were coordinated.
+
+## Responding to Tutor Feedback as a Team
+
+| Feedback point | Response recorded in my notes | Collaboration issue to explain |
+| --- | --- | --- |
+| Week 7: gaps in supporting evidence | Further research and revision of unsupported points. | How research material was brought back into the team's argument. |
+| Week 10: findings need original interview evidence | Report revision to connect statements to findings. | How quotations, interpretation, and design claims were checked during integration. |
+
+## Reflection on the Process
+
+A future improvement would be to assign an evidence owner and version identifier to each major claim and artefact. This is a proposal for improving the process, not a method claimed to have been used this semester. It could reduce the amount of reconciliation needed when assembling the final report and make individual contributions easier to trace.
