@@ -88,13 +88,14 @@ This page follows my work and learning from Weeks 2–13. Each week contains thr
 
 **Reflection.** Before-and-after screenshots with version labels would demonstrate my work more clearly than a general statement that I improved the prototype. The next evaluation should test interpretation and the predicted effects of permission changes.
 
-## Week 13: Reporting and Communication
+## Week 13: Integrating the Final Work and Communicating AIRIS
 
-**Work.** I worked on the report, searched for supporting literature, created the promotional page, and worked on QR-code materials. The final organisation and integration of most reports was a recurring part of my contribution across the project.
+**Work and difficulty.** I worked on the report, searched for supporting literature, created the promotional page, and worked on QR-code materials. Final organisation and integration of most reports was a recurring contribution. By this stage, the material included earlier label concepts, tests, later interviews, and an evolving app prototype. Bringing those together required more than consistent formatting: descriptions and evidence needed to match the correct stage of the project.
 
-**Developing understanding.** The report and promotional page served different audiences. The report needed the reasoning and evidence, while the promotional page needed a concise introduction and a clear route to the demonstration.
+**Response and communication.** The integrated report needed to explain what supported the proposal and what remained untested. The promotional page condensed the project into its key features and a route towards the demonstration. These outputs required different levels of detail but consistent claims. Existing AIRIS material identifies the student-prototype status, demo data, and simulated controls; those distinctions are relevant to how the work is presented publicly.
 
-**Reflection.** Both outputs needed consistent claims and a visible distinction between a student prototype and a working service. I would verify the final copy, print readability, and QR destination, and retain examples showing my edits and design decisions.
+**Reflection.** Looking back, earlier version control and a shared claim-and-source record could have reduced the amount of reconciliation needed near the end. I also learned that concise promotional wording can overstate a feature if its limits disappear during editing. I would preserve those limits while checking readability, final copy, and the QR destination at the intended print size. Evidence of my report edits and promotional revisions would help explain both the practical work and the judgement involved.
+
 
 ---
 
