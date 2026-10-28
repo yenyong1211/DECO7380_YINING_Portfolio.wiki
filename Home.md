@@ -70,7 +70,8 @@ The contribution pages below explain the purpose, method, evidence, and limits o
 | Page | Focus |
 | --- | --- |
 | [Weekly Studio Reflections](Weekly-Studio-Reflections) | Weekly development, tutor feedback, and changes in my thinking. |
-| [Research and Prototyping](Research-and-Prototyping) | Literature, interviews, findings, label testing, Figma UI, and prototype iteration. |
+| [User Research](User-Research) | Initial five interviews, three follow-up interviews, findings, and literature reading. |
+| [Prototyping and Testing](Prototyping-and-Testing) | A/B/C concepts, formative testing, Figma UI, Access History, and prototype iteration. |
 | [Teamwork, Project Planning, and Collaboration](Teamwork-Project-Planning-and-Collaboration) | Report integration, coordination, planning, and project communication. |
 | [AI Use](AI-Use) | Tools, purposes, verification, and limits of AI assistance. |
 | [Ethical Considerations](Ethical-Considerations) | Research data, affected stakeholders, uncertainty, and simulated controls. |
