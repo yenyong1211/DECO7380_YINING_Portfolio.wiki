@@ -8,45 +8,45 @@ This page follows my work and learning from Weeks 2–13. Each week contains thr
 
 ## Weeks 2–3: Exploring Topics and Forming the Team
 
-**Work.** We formed our project team, discussed our interests, and reviewed the themes introduced in class. I participated in comparing water saving, light pollution, CCTV transparency, and microbial ecology, considering the problem, potential users, and opportunities for further research. We eventually selected home CCTV privacy and transparency. The whiteboard photograph records the directions considered during this discussion.
+**Work and difficulty.** We formed our team and compared water saving, light pollution, CCTV transparency, and microbial ecology. I participated in discussing possible users, problems, and research opportunities. At this point our exploration was broad, and we spent considerable time discussing what to make before establishing exactly which problem we wanted to investigate. Some team members also questioned whether privacy would be difficult to research and whether we could find enough relevant information and evidence.
 
-**Discussion and feedback.** During the Week 2 studio, our tutor described feeling safer because of the CCTV she had seen on roads in China, while also recognising privacy concerns. This discussion helped us consider the tension between safety and privacy. It was an initial perspective that helped frame our questions, rather than research evidence about home CCTV users.
+**Response and developing direction.** We continued comparing the options and eventually selected home CCTV privacy and transparency. During the Week 2 studio, our tutor described a tension between the feeling of safety associated with CCTV and concerns about privacy. That gave us a useful starting question, although it was a discussion perspective rather than evidence about home users. I was interested in microbial ecology, but the team's limited familiarity with that topic also influenced the decision. The whiteboard records the alternatives considered.
 
-**Reflection.** I was particularly interested in microbial ecology, but the other team members were less familiar with the area, which contributed to our decision not to pursue it. I learned to consider the team's shared knowledge, research capacity, and opportunities for everyone to contribute alongside my own interests. If choosing a topic again, I would make those criteria explicit so that the decision was easier to explain.
+**Reflection.** Looking back, the problem was not simply having too many ideas; we lacked a shared basis for deciding which direction was researchable. Concerns about privacy evidence were useful because they exposed uncertainty, but we needed to investigate those concerns rather than assume the topic could not be supported. I learned to consider personal interest alongside the team's knowledge, access to evidence, and opportunities for everyone to contribute. In a future project, I would agree on those criteria earlier and carry out a small initial source search before committing to a solution.
 
-*Figure: Team whiteboard from the early topic discussion, showing the alternative directions considered before selecting CCTV transparency. Photograph to be added.*
+*Figure: Team whiteboard showing alternative project directions before the selection of CCTV transparency. Photograph to be added.*
 
-## Week 4: Establishing the Direction
+## Week 4: Establishing a Researchable Direction
 
-**Work.** I participated in topic discussions, researched the background, searched for and read literature, and helped identify stakeholders. I also contributed to interviews and initial findings as we established a direction around home CCTV privacy and transparency.
+**Work and difficulty.** I participated in developing the topic, researched its background, searched for and read literature, helped identify stakeholders, and contributed to interviews and initial findings. Although we had selected CCTV privacy, the scope remained broad. Storage, data flow, manufacturer access, household sharing, and user control could each lead to a different project. We were still working out what we should design, while concerns remained about whether enough relevant evidence could be found.
 
-**Developing understanding.** These activities raised more specific questions about where recordings were stored, who could access them, and what users understood about their controls. Literature and interviews provided different kinds of evidence for narrowing the problem.
+**Response and developing understanding.** I contributed to building the evidence through literature and interviews rather than treating privacy as one general issue. These activities provided different perspectives: academic sources offered concepts and previous findings, while interviews helped us investigate users' experiences and understanding. The task became deciding which concerns were connected and which could be examined within our available time. Finding material was progress, but its relevance to the particular problem still needed explanation.
 
-**Reflection.** Looking back, collecting material was only the beginning. I needed to explain how each source or finding related to the problem we were defining. A clearer record connecting evidence to decisions would have helped at this early stage.
+**Reflection.** The early difficulty showed me that selecting a topic is different from identifying a focused problem. Searching broadly can generate more possible directions without resolving which one matters. I would improve this stage by keeping a short record of each candidate problem, the evidence available, the affected users, and the unanswered questions. That would help the team decide what to investigate next and make the later narrowing process more explicit.
 
-## Week 5: Problem Identification
+## Week 5: Problem Identification and Presentation Reflection
 
-**Work.** I worked on the Project Problem Identification stage and documented the problems we were investigating. I also reviewed the presentation as a point for reflection.
+**Work and difficulty.** I worked on problem identification and documented the concerns we were investigating. Preparing and reviewing the presentation required us to explain a direction that was still developing. We had research activities and possible ideas, but our early exploration was broad and we were still discussing what to make. This made the connection between the problem, the supporting evidence, and the proposed direction an important issue to examine.
 
-**Developing understanding.** This stage required us to explain the project as a clear problem rather than a broad topic. My notes identify concerns about the presentation, but do not specify the exact weaknesses or feedback.
+**Response and presentation review.** The early presentations and their feedback became points for reconsidering our direction. My notes for this week identify the presentation as something to reflect on, and the following week's work focused on narrowing the scope through literature and interviews. The exact comments from the first presentation are not yet recorded here, so this account does not attribute a particular criticism to the tutor. The useful task was to revisit how clearly our evidence explained the problem rather than only adding more ideas to the presentation.
 
-**Reflection.** Before submission, I need to add one concrete presentation example and explain how it affected our next step. I should use the actual slides or feedback rather than reconstructing a criticism that is not recorded.
+**Reflection.** A presentation can expose gaps that are less visible when the team discusses ideas internally. If the explanation depends on broad statements about privacy, it becomes difficult to defend why a particular intervention is appropriate. I would use the original slides and feedback to identify one example of an unclear claim and trace how we changed it. This would make the reflection more specific and distinguish what I learned from the presentation from what I understood only later.
 
 ## Week 6: Narrowing the Scope
 
-**Work.** I contributed to narrowing the scope and continued literature reading and interviews. The research supported a more focused direction within home CCTV privacy.
+**Work and difficulty.** I contributed to narrowing the project and continued literature reading and interviews. The challenge was to move beyond the general aim of improving CCTV privacy without selecting a solution too quickly. Concerns about finding suitable sources and evidence made this difficult: a topic could seem interesting but still be hard to justify in the specific context of home CCTV.
 
-**Developing understanding.** A narrower topic still needed evidence. The task was to identify which concerns were relevant to our users and could be investigated in sufficient depth within the project.
+**Response and developing understanding.** We continued research while reducing the scope. My contribution involved looking for evidence that could clarify which concerns deserved attention, including access, storage, and user control. Literature, interviews, and product information served different purposes; none could simply substitute for the others. This approach helped turn the question from what we could build towards what problem we had a defensible reason to address.
 
-**Reflection.** I began to see scope selection as a research decision. If repeating this stage, I would record both the selected focus and the alternatives we set aside, together with the evidence and practical constraints behind that choice.
+**Reflection.** Narrowing the scope was an iterative research task rather than a single team decision. It required accepting that some interesting questions would remain outside the project. I would improve the process by documenting why a direction was retained or set aside, including missing evidence and practical limits. This would also help team members discuss doubts about feasibility through specific questions rather than a general judgement that privacy was too difficult.
 
-## Week 7: Strengthening the Evidence
+## Week 7: Revising the Argument After Feedback
 
-**Work.** I researched existing products, local contextual factors, and policies, and looked for support for individual points in our argument. My note mentions 20 research items, but their type remains unconfirmed, so I do not describe them as 20 papers or products.
+**Work and difficulty.** I researched existing products, local contextual factors, and policies, and searched for evidence to support individual points in the project. My note mentions 20 research items, but does not identify their type, so I do not present that as 20 papers or products. The main challenge was that a plausible privacy concern did not automatically provide enough evidence for the particular problem or design direction we were proposing.
 
-**Feedback.** Tutor feedback prompted us to reconsider weaknesses in our current work. We revised the project and added evidence where our explanations or claims were not sufficiently supported.
+**Feedback and response.** Tutor feedback prompted us to reconsider weaknesses in the work and supplement missing evidence. I contributed through further research and product comparisons, helping build a clearer basis for our claims. This was part of the wider process of reviewing the early presentations and their feedback. The documented issue here is the need for stronger supporting evidence; the exact wording and separate comments from each presentation still need to be checked against the original feedback.
 
-**Reflection.** The main lesson was to justify each point rather than rely on a plausible idea. I would improve this process by keeping a claim-and-source table, making it easier to distinguish documented facts, interpretations, and unresolved questions.
+**Reflection.** I learned that accumulating sources is different from strengthening an argument. A source is useful when its relevance and limitations are clear, and when it changes or supports a particular decision. If repeating this stage, I would organise a claim-and-source table from the beginning and mark statements that were interpretations, assumptions, or still unsupported. This could have reduced the amount of evidence reconstruction needed after feedback.
 
 ## Week 8: Connecting Research to Testing
 
