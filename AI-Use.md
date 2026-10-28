@@ -1,4 +1,4 @@
-[Home](Home) · [Weekly Studio Reflections](Weekly-Studio-Reflections) · [User Research](User-Research) · [Prototyping](Prototyping) · [Teamwork, Project Planning, and Collaboration](Teamwork-Project-Planning-and-Collaboration) · [AI Use](AI-Use) · [Ethical Considerations](Ethical-Considerations)
+[Home](Home) · [Weekly Studio Reflections](Weekly-Studio-Reflections) · [Research and Prototyping](Research-and-Prototyping) · [Teamwork, Project Planning, and Collaboration](Teamwork-Project-Planning-and-Collaboration) · [AI Use](AI-Use) · [Ethical Considerations](Ethical-Considerations)
 
 ---
 
@@ -34,4 +34,4 @@ Before submission, I will confirm the tools and purposes used across the project
 
 ## Evidence to complete
 
-The strongest remaining additions are dated examples of my report edits, labelled prototype screenshots, an anonymised record from a test I conducted, my promotional page, and my own revision of the draft reflections. The [weekly page](Weekly-Research-and-Reflection) retains questions about details that are not yet documented.
+The strongest remaining additions are dated examples of my report edits, labelled prototype screenshots, an anonymised record from a test I conducted, my promotional page, and my own revision of the draft reflections. The [weekly page](Weekly-Studio-Reflections) retains questions about details that are not yet documented.
