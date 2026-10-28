@@ -34,11 +34,11 @@ This page follows my work and learning from Weeks 2–13. Each week contains thr
 
 ## Week 6: Narrowing the Scope
 
-**Work and difficulty.** I contributed to narrowing the project and continued literature reading and interviews. The challenge was to move beyond the general aim of improving CCTV privacy without selecting a solution too quickly. Concerns about finding suitable sources and evidence made this difficult: a topic could seem interesting but still be hard to justify in the specific context of home CCTV.
+**Work.** I participated in discussions about how to move the project forward and narrow its scope.
 
-**Response and developing understanding.** We continued research while reducing the scope. My contribution involved looking for evidence that could clarify which concerns deserved attention, including access, storage, and user control. Literature, interviews, and product information served different purposes; none could simply substitute for the others. This approach helped turn the question from what we could build towards what problem we had a defensible reason to address.
+**Discussion.** Our early direction was too broad, so we reconsidered which privacy concerns to focus on and what to prioritise next.
 
-**Reflection.** Narrowing the scope was an iterative research task rather than a single team decision. It required accepting that some interesting questions would remain outside the project. I would improve the process by documenting why a direction was retained or set aside, including missing evidence and practical limits. This would also help team members discuss doubts about feasibility through specific questions rather than a general judgement that privacy was too difficult.
+**Reflection.** I learned that moving forward did not always mean adding more ideas. We needed a clearer focus before deciding what to develop.
 
 ## Week 7: Revising the Argument After Feedback
 
