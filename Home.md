@@ -69,12 +69,12 @@ The contribution pages below explain the purpose, method, evidence, and limits o
 
 | Page | Focus |
 | --- | --- |
-| [Research and Problem Framing](Research-and-Problem-Framing) | Why the problem narrowed from general CCTV privacy to understandable information and practical control. |
-| [Privacy Labels and User Testing](Privacy-Labels-and-User-Testing) | Parameters, A/B/C concepts, testing methods, and the limits of the available evidence. |
-| [Access History Prototype](Access-History-Prototype) | My prototype contribution, illustrated with a sample access record and the connection to permissions. |
-| [Report Integration and Project Communication](Report-Integration-and-Project-Communication) | My responsibility for report organisation and the AIRIS promotional page. |
-| [Critical Reflection and AI Use](Critical-Reflection-and-AI-Use) | Learning, limitations, future improvements, and a critical acknowledgement of AI assistance. |
-| [Weekly Research & Reflection](Weekly-Research-and-Reflection) | Activities and feedback from Weeks 4–13. |
+| [Weekly Studio Reflections](Weekly-Studio-Reflections) | Weekly development, tutor feedback, and changes in my thinking. |
+| [User Research](User-Research) | Literature reading, interviews, findings, and formative label testing. |
+| [Prototyping](Prototyping) | Figma UI, prototype development, Access History, and iteration. |
+| [Teamwork, Project Planning, and Collaboration](Teamwork-Project-Planning-and-Collaboration) | Report integration, coordination, planning, and project communication. |
+| [AI Use](AI-Use) | Tools, purposes, verification, and limits of AI assistance. |
+| [Ethical Considerations](Ethical-Considerations) | Research data, affected stakeholders, uncertainty, and simulated controls. |
 
 ## Overall Reflection
 
@@ -82,12 +82,12 @@ My research journey shows how the project moved from a broad privacy topic towar
 
 Tutor feedback encouraged me to recognise gaps in our evidence and return to research. This helped me see research as an ongoing part of design, rather than a stage completed before prototyping.
 
-[Read the critical reflection and AI-use review draft](Critical-Reflection-and-AI-Use).
+[Read the critical reflection and AI-use review draft](AI-Use).
 
 ---
 
 ## AI Acknowledgement
 
-OpenAI Codex / ChatGPT assisted with translation, organisation, drafting, source-based examples, and GitHub Wiki publishing. Personal reflections remain review drafts. The [AI-use page](Critical-Reflection-and-AI-Use) explains the known assistance and the project-wide details still to confirm.
+OpenAI Codex / ChatGPT assisted with translation, organisation, drafting, source-based examples, and GitHub Wiki publishing. Personal reflections remain review drafts. The [AI-use page](AI-Use) explains the known assistance and the project-wide details still to confirm.
 
 [Back to top](#yining-zhu--portfolio)
