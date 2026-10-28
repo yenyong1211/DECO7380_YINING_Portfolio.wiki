@@ -1,172 +1,93 @@
-[Home](Home) · [Weekly Studio Reflections](Weekly-Studio-Reflections) · [User Research](User-Research) · [Prototyping](Prototyping) · [Teamwork, Project Planning, and Collaboration](Teamwork-Project-Planning-and-Collaboration) · [AI Use](AI-Use) · [Ethical Considerations](Ethical-Considerations)
+[Home](Home) · [Weekly Studio Reflections](Weekly-Studio-Reflections) · [Research and Prototyping](Research-and-Prototyping) · [Teamwork, Project Planning, and Collaboration](Teamwork-Project-Planning-and-Collaboration) · [AI Use](AI-Use) · [Ethical Considerations](Ethical-Considerations)
 
 ---
 
 # Weekly Studio Reflections
 
-**Yining Zhu · Team ANN · DECO7380**
+This page follows my work and learning from Weeks 4–13. Each week contains three short paragraphs: the work, the developing understanding or feedback, and the reflection or next step. Reflective wording remains a draft for my review. Detailed artefacts and methods are on the thematic pages.
 
-This page records my work from Week 4 to Week 13, covering research, testing, report integration, prototype development, and project communication. The weekly activities are based on my project notes. Reflections are a working draft developed from those notes and should be checked against my own experience before final submission.
+## Week 4: Establishing the Direction
 
-## How to Read These Reflections
+**Work.** I participated in topic discussions, researched the background, searched for and read literature, and helped identify stakeholders. I also contributed to interviews and initial findings as we established a direction around home CCTV privacy and transparency.
 
-This page follows the development of my thinking across the semester. Detailed research methods, testing evidence, prototype interactions, and report artefacts are presented on the thematic pages. Here, the focus is what changed, what prompted that change, and what I would do differently.
+**Developing understanding.** These activities raised more specific questions about where recordings were stored, who could access them, and what users understood about their controls. Literature and interviews provided different kinds of evidence for narrowing the problem.
 
-## Weekly Overview
+**Reflection.** Looking back, collecting material was only the beginning. I needed to explain how each source or finding related to the problem we were defining. A clearer record connecting evidence to decisions would have helped at this early stage.
 
-| Week | Main focus |
-| --- | --- |
-| [4](#week-4--establishing-the-project-direction) | Topic, background research, stakeholders, interviews, and initial findings |
-| [5](#week-5--problem-identification) | Problem identification and presentation reflection |
-| [6](#week-6--narrowing-the-scope) | Narrowing the scope through literature and interviews |
-| [7](#week-7--strengthening-the-evidence-base) | Extensive research, product comparisons, policy, and tutor feedback |
-| [8](#week-8--connecting-research-to-a-testing-framework) | Findings, CCTV model selection, privacy parameters, scoring, and testing plans |
-| [9](#week-9--testing-and-report-development) | Testing, report organisation, and literature updates |
-| [10](#week-10--making-interview-evidence-traceable) | Tutor feedback on using original interview quotations |
-| [11](#week-11--further-interviews-and-prototype-history) | Further evidence, four interviews, and prototype history |
-| [12](#week-12--prototype-refinement) | Improving the prototype |
-| [13](#week-13--final-report-and-project-communication) | Report, literature, promotional page, and QR codes |
+## Week 5: Problem Identification
 
----
+**Work.** I worked on the Project Problem Identification stage and documented the problems we were investigating. I also reviewed the presentation as a point for reflection.
 
-## Week 4 — Establishing the Project Direction
+**Developing understanding.** This stage required us to explain the project as a clear problem rather than a broad topic. My notes identify concerns about the presentation, but do not specify the exact weaknesses or feedback.
 
-### What I worked on
+**Reflection.** Before submission, I need to add one concrete presentation example and explain how it affected our next step. I should use the actual slides or feedback rather than reconstructing a criticism that is not recorded.
 
-- Participated in topic discussions and helped establish the project theme and direction.
-- Researched the project background, searched for relevant literature, and read academic sources.
-- Helped identify stakeholders, conducted interviews, and contributed to the initial findings.
+## Week 6: Narrowing the Scope
 
-### Reflection — draft
+**Work.** I contributed to narrowing the scope and continued literature reading and interviews. The research supported a more focused direction within home CCTV privacy.
 
-This stage brought together several forms of research: background information, academic literature, stakeholder analysis, and interviews. The important next step was to connect these activities to a clear problem statement, rather than leave them as separate collections of information.
+**Developing understanding.** A narrower topic still needed evidence. The task was to identify which concerns were relevant to our users and could be investigated in sufficient depth within the project.
 
-## Week 5 — Problem Identification
+**Reflection.** I began to see scope selection as a research decision. If repeating this stage, I would record both the selected focus and the alternatives we set aside, together with the evidence and practical constraints behind that choice.
 
-### What I worked on
+## Week 7: Strengthening the Evidence
 
-- Worked on the **Project — Problem Identification** stage and documented the problems under investigation.
-- Reviewed the presentation and considered what needed improvement.
+**Work.** I researched existing products, local contextual factors, and policies, and looked for support for individual points in our argument. My note mentions 20 research items, but their type remains unconfirmed, so I do not describe them as 20 papers or products.
 
-### Reflection to develop
+**Feedback.** Tutor feedback prompted us to reconsider weaknesses in our current work. We revised the project and added evidence where our explanations or claims were not sufficiently supported.
 
-My notes identify the presentation as a point for reflection, but do not yet specify its weaknesses. This section needs a concrete example of what was unclear, what feedback we received, and how it affected the next stage. I have not treated an assumed presentation problem as established feedback.
+**Reflection.** The main lesson was to justify each point rather than rely on a plausible idea. I would improve this process by keeping a claim-and-source table, making it easier to distinguish documented facts, interpretations, and unresolved questions.
 
-## Week 6 — Narrowing the Scope
+## Week 8: Connecting Research to Testing
 
-### What I worked on
+**Work.** I organised and updated findings and worked on CCTV model selection. My work followed the shared development process from privacy parameters and a framework to evidence collection, scoring, simulated data, A/B/C testing options, and the second iteration. I also began Wiki documentation.
 
-- Contributed to narrowing the project scope.
-- Continued reviewing literature and conducting interviews to support the more focused direction.
+**Developing understanding.** The parameter framework needed a clear link to the evidence behind it. The scoring mechanism introduced a further question: whether users could understand what a score represented and how it related to the underlying facts.
 
-### Reflection — draft
+**Reflection.** I needed to distinguish simulated material from real monitoring data and design proposals from test results. Specific A/B/C outcomes should be supported by the actual testing record, rather than inferred from the existence of three concepts.
 
-Narrowing the scope required returning to research. A more focused topic still needed support from literature and interviews, so the task was to clarify which concerns the project could investigate in sufficient depth.
+## Week 9: Testing and Report Development
 
-## Week 7 — Strengthening the Evidence Base
+**Work.** I carried out a test, organised the report, and updated the literature. This connected my testing contribution with the task of explaining the project in the report.
 
-### What I worked on
+**Developing understanding.** A test record was more useful when it explained the task, participant interpretation, assistance, and observed difficulty. Preference alone could not establish whether someone understood the privacy information.
 
-- Undertook extensive research and compared existing products.
-- Investigated local contextual factors and relevant policies.
-- Looked for evidence to support individual points in our project argument.
-- Reviewed tutor feedback and contributed to revising the work and filling gaps in the evidence.
+**Reflection.** I would make the relationship between observation and revision more explicit. Each reported design change should identify the tested version and the evidence behind it, while keeping my own sessions distinct from the team's wider testing programme.
 
-### Reflection
+## Week 10: Showing the Basis of Findings
 
-This week, we received tutor feedback that prompted us to reconsider the weaknesses in our current work. We responded by revising the project and adding missing evidence. The key lesson was that each point needed support: a plausible explanation or design idea was not enough on its own.
+**Feedback.** The tutor advised that the report should include participants' original interview statements as evidence rather than presenting only the findings.
 
-*Record to clarify: my original note mentions “20” research items, but does not identify whether these were sources, products, or another type of item. The count is not presented here as 20 papers or 20 products.*
+**Developing understanding.** This highlighted the difference between giving a conclusion and showing how it was reached. Relevant quotations can connect an interpretation to its source, but they need enough context to avoid overstating the participant's meaning.
 
-## Week 8 — Connecting Research to a Testing Framework
+**Reflection.** In report integration, I needed to check the chain from participant evidence to finding and design implication. I should verify wording against the source and distinguish edited transcripts or summaries from certified verbatim recordings.
 
-### What I worked on
+## Week 11: Further Interviews and History
 
-- Organised and updated the findings and worked on selecting the CCTV model for the project.
-- Contributed to the process of translating earlier research into privacy protection parameters and a parameter framework.
-- Worked through evidence collection, a scoring mechanism, simulated monitoring data, and three testing options labelled **A, B, and C**.
-- Contributed to the testing process and to establishing the second iteration of the model.
-- Began documenting weekly activities and reflections for the Wiki.
+**Work.** I searched for further evidence, conducted four interviews, and worked on the prototype's history section. These are the activities recorded in my weekly notes.
 
-### Development sequence
+**Developing understanding.** The shared later analysis contains six transcripts, which is different from my personal count of four interviews. Research about access and activity records helped motivate history-related design work, but did not validate the resulting interface.
 
-**Earlier research → privacy protection parameters → parameter framework → evidence collection → scoring mechanism → simulated monitoring data → A/B/C testing options → testing → second iteration**
+**Reflection.** My portfolio needs to identify the sessions I conducted and the prototype changes I made. I would connect each relevant observation to a specific decision while preserving the distinction between shared findings and my individual contribution.
 
-### Reflection — draft
+## Week 12: Refining the Prototype
 
-This stage connected research to a more structured design and testing process. The framework needed a clear relationship between its parameters, the evidence behind them, and the scoring mechanism. Simulated monitoring data also needed to be described clearly so that readers could distinguish the test material from real monitoring records.
+**Work.** I continued improving the prototype. The Prototyping section of the combined research page presents the Access History and viewing-permission flow in more detail.
 
-*The details of A/B/C and the resulting changes will be added from the testing records; the labels alone do not establish what was tested or which option performed best.*
+**Developing understanding.** Refinement involved making the interaction concrete: inspecting a visit, understanding what it referred to, and reviewing the relevant permission. A completed screen alone did not show that a user could interpret those relationships independently.
 
-## Week 9 — Testing and Report Development
+**Reflection.** Before-and-after screenshots with version labels would demonstrate my work more clearly than a general statement that I improved the prototype. The next evaluation should test interpretation and the predicted effects of permission changes.
 
-### What I worked on
+## Week 13: Reporting and Communication
 
-- Carried out a test.
-- Organised the report and updated the literature.
+**Work.** I worked on the report, searched for supporting literature, created the promotional page, and worked on QR-code materials. The final organisation and integration of most reports was a recurring part of my contribution across the project.
 
-### Reflection — draft
+**Developing understanding.** The report and promotional page served different audiences. The report needed the reasoning and evidence, while the promotional page needed a concise introduction and a clear route to the demonstration.
 
-Testing and report preparation were closely connected at this stage. To make the test useful as evidence, the report needed to explain its purpose, what happened, and what it meant for the next design decision. The specific observations and changes still need to be linked to the test record.
-
-## Week 10 — Making Interview Evidence Traceable
-
-### Feedback received
-
-The tutor advised that the report should include **participants' original interview quotations as evidence**, rather than presenting only the findings.
-
-### Reflection — draft
-
-This feedback highlighted a gap between reporting an interpretation and showing its basis. Findings need to be connected to relevant participant statements so that readers can understand how the interpretation was reached. Quotations should support the analysis and retain enough context to avoid overstating what a participant meant.
-
-## Week 11 — Further Interviews and Prototype History
-
-### What I worked on
-
-- Searched for further evidence.
-- Conducted four interviews.
-- Worked on the **history section of the prototype**.
-
-### Reflection — draft
-
-This week combined further research with prototype work. In documenting it, I need to show which interview evidence informed which decisions, while distinguishing my work on the history section from the rest of the team's prototype. The interview findings and resulting design changes should be added from the actual records.
-
-## Week 12 — Prototype Refinement
-
-### What I worked on
-
-- Continued improving the prototype.
-
-### Reflection — draft
-
-The portfolio should make this refinement visible through specific examples. Before-and-after screenshots and a short explanation of each change would help demonstrate my contribution more clearly than the general statement that I improved the prototype. The precise changes remain to be documented.
-
-## Week 13 — Final Report and Project Communication
-
-### What I worked on
-
-- Worked on the report and searched for supporting literature.
-- Created the project's **promotional page**.
-- Worked on QR-code materials for accessing the project.
-
-### Reflection — draft
-
-The final stage involved both detailed reporting and concise public communication. The report needed to explain the project's reasoning and evidence, while the promotional page needed to introduce the project clearly. These outputs should communicate the same project claims consistently, with the promotional material avoiding claims stronger than the evidence supports.
+**Reflection.** Both outputs needed consistent claims and a visible distinction between a student prototype and a working service. I would verify the final copy, print readability, and QR destination, and retain examples showing my edits and design decisions.
 
 ---
-
-## Reflection Across the Semester — Draft
-
-My work developed from topic exploration and research into testing, prototype development, report integration, and project communication. Two feedback moments stand out in the weekly record: Week 7 prompted us to strengthen missing evidence, and Week 10 highlighted the need to support interview findings with original quotations.
-
-My role in the final organisation of most reports also forms an important part of my contribution. The portfolio should show this through report versions and examples of the material I brought together, alongside evidence of my research, tests, prototype work, and promotional page.
-
-## Evidence to Add Before Final Submission
-
-The activities above are documented from my notes; supporting artefacts have not yet been attached to this page. Useful evidence includes literature and product comparison records, anonymised interview excerpts, tutor feedback, test plans and results, report revision history, screenshots of my prototype contributions, and the promotional page and QR-code materials.
 
 ## AI Acknowledgement
 
-Generative AI helped translate and organise my weekly notes and draft reflective wording for this page. Draft reflections and unresolved details are labelled for my review. No interview quotations, test results, or literature citations were generated as evidence.
-
-[← Back to Portfolio Home](Home)
+OpenAI Codex / ChatGPT helped organise and translate my notes and draft these reflections. I need to review the wording against my experience and supporting artefacts. See [AI Use](AI-Use) for the broader statement.
