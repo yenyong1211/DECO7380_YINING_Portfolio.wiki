@@ -1,23 +1,16 @@
-[← Portfolio Home](Home)
+[Home](Home) · [Weekly Studio Reflections](Weekly-Studio-Reflections) · [User Research](User-Research) · [Prototyping](Prototyping) · [Teamwork, Project Planning, and Collaboration](Teamwork-Project-Planning-and-Collaboration) · [AI Use](AI-Use) · [Ethical Considerations](Ethical-Considerations)
 
-# Weekly Research & Reflection
+---
+
+# Weekly Studio Reflections
 
 **Yining Zhu · Team ANN · DECO7380**
 
 This page records my work from Week 4 to Week 13, covering research, testing, report integration, prototype development, and project communication. The weekly activities are based on my project notes. Reflections are a working draft developed from those notes and should be checked against my own experience before final submission.
 
-## My Contribution at a Glance
+## How to Read These Reflections
 
-My contribution extended across the project rather than being limited to the initial research stage. I contributed to background research, literature review, stakeholder identification, interviews, and findings development. I also carried out multiple tests, worked on parts of the prototype, created the project promotional page, and took responsibility for the final organisation and integration of most reports.
-
-| Area | My contribution |
-| --- | --- |
-| **Research and problem framing** | Topic discussions, background and literature research, stakeholder identification, interviews, and findings refinement. |
-| **Evidence building** | Research into existing products, local contextual factors, and policies; finding evidence to support project claims and design parameters. |
-| **Testing and iteration** | Carrying out multiple tests across the project and contributing to the process of refining the prototype. |
-| **Report integration** | Bringing together and organising most reports at the final stage, alongside updating literature and supporting evidence. This describes integration responsibility; it does not mean I wrote every section alone. |
-| **Prototype development** | Contributing to parts of the prototype, including work on the history section in Week 11 and further refinement in Week 12. |
-| **Project communication** | Creating the project promotional page and working on QR-code materials in Week 13. |
+This page follows the development of my thinking across the semester. Detailed research methods, testing evidence, prototype interactions, and report artefacts are presented on the thematic pages. Here, the focus is what changed, what prompted that change, and what I would do differently.
 
 ## Weekly Overview
 
