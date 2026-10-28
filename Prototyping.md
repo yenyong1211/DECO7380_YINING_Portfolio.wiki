@@ -84,3 +84,18 @@ The connection between research and a feature is a design rationale, not proof t
 ## Examples to Present in an Interview
 
 I can explain the distinction between motion events and camera access, the difference between recording time and viewing time, and why a current permission change should not rewrite historical records. Version-labelled screenshots and the corresponding source files should accompany these explanations. Individual implementation claims still need to match the project's revision history.
+
+## Figma UI Evidence
+
+[Open my Access History UI in Figma](https://www.figma.com/design/VltMi5gQKe9sfibiUJXZUG/7380history)
+
+The file contains the Today overview, an expanded Emma visit record, a Yesterday state, four viewing-permission states, and a saved-permissions confirmation. These screens show the proposed flow from inspecting camera access to reviewing and changing what a shared viewer can see.
+
+| UI evidence | What it communicates | Design question |
+| --- | --- | --- |
+| Today and Yesterday | Access records organised by date. | Can users find a visit on the intended day? |
+| Emma expanded | Live viewing and recording visits for a named shared viewer. | Can users distinguish viewing time from the time of the recording? |
+| Original view / Hide faces / Hide whole person / No access | Four proposed visibility states with visual previews. | Can users predict the effect of each option? |
+| Permissions saved | Feedback after updating the setting. | Is the affected person and future-access scope clear? |
+
+The Figma UI is design evidence. Its visual previews do not establish working video masking or security enforcement. The final implemented prototype is a separate artefact; its screenshots should be version-labelled rather than presented as identical to this Figma design.
