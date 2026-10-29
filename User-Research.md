@@ -10,65 +10,101 @@ My research examined how people understand home CCTV data practices and how thos
 
 ## Round 1: Initial Interviews
 
-### Why I conducted the interviews
+**Goal:** Investigate participants' understanding of CCTV storage, data flow, access, trust, and privacy information before selecting a design direction.
 
-The early topic of CCTV privacy was broad. I wanted to investigate participants' understanding of storage, data flow, access, trust, and privacy information before deciding what the project should address. These questions helped move the work beyond discussing possible features.
+**File:** [Interview_1_Questions.md](https://github.com/yenyong1211/YINING_ZHU_Evidence/blob/main/Interview/Interview_1_Questions.md)
 
-### What I did and how
+**Interview records:** [P1](https://github.com/yenyong1211/YINING_ZHU_Evidence/blob/main/Interview/Initial_Interview_P1.md) · [P2](https://github.com/yenyong1211/YINING_ZHU_Evidence/blob/main/Interview/Initial_Interview_P2.md) · [P3](https://github.com/yenyong1211/YINING_ZHU_Evidence/blob/main/Interview/Initial_Interview_P3.md) · [P4](https://github.com/yenyong1211/YINING_ZHU_Evidence/blob/main/Interview/Initial_Interview_P4.md) · [P5](https://github.com/yenyong1211/YINING_ZHU_Evidence/blob/main/Interview/Initial_Interview_P5.md)
 
-I read relevant literature, prepared the interview questions, and conducted five interviews. The question guide covered CCTV use, storage, access, privacy information, trust, transparency needs, and a mental-model activity. The questions and follow-ups provided a way to investigate both people's experiences and the explanations they gave for their understanding.
+### My Contribution and Method
 
-The initial records include different contexts, including current users and a potential buyer. This variation provided contrasting perspectives, but the five interviews cannot represent all home CCTV users. The interview documents also contain preliminary analysis, which should be distinguished from participants' statements.
+I read relevant literature, prepared the interview questions, and conducted five interviews in Week 4. I then organised the findings and contributed to the report in Week 5. The guide covers CCTV use, storage, access, privacy information, trust, transparency needs, and a mental-model activity. Follow-up questions explored the reasons behind participants' answers rather than only recording whether they knew a technical term.
 
-### Key findings and design implications
+The five records include current users and a potential buyer. Their experiences offer contrasting perspectives, but do not represent all home CCTV users. The excerpts below reproduce wording in the uploaded English records; they are not presented as certified verbatim audio quotations. Researcher commentary and preliminary findings within those files are separate from participant answers.
 
-The following points paraphrase the supplied P1–P5 records. They are interpretations of the accounts, not verified facts about manufacturers' actual data practices.
+### Key Findings and Supporting Evidence
 
-| Finding | Example from the records | Implication for the project |
-| --- | --- | --- |
-| Being able to use a camera does not necessarily mean understanding its data flow. | The records contain uncertainty about storage, retention, and how footage reaches the phone. | Explain the relationship between the camera, storage, and remote viewing. |
-| Access involves conditions, not only a list of viewers. | Participants discussed permission, being informed, and circumstances in which company access might be acceptable. | State who may access information and under what documented conditions. |
-| Privacy concerns can influence trust and purchasing. | The potential buyer in P3 described privacy as a reason for remaining undecided. | Explore useful information before purchase as well as during use. |
-| Understanding varies between participants. | P5 described cloud storage and retention more confidently than some other participants. | Avoid presenting all users as having the same knowledge or needs. |
-| Concise explanations may be worth exploring. | Some records describe preferences for clear summaries rather than long policy text. | Test information presentation rather than assume that short text improves understanding. |
+#### 1. Operating a camera does not necessarily mean understanding its data practices
 
-### Evidence to include
+**File:** [Initial_Interview_P1.md](https://github.com/yenyong1211/YINING_ZHU_Evidence/blob/main/Interview/Initial_Interview_P1.md)
 
-- Initial interview-question guide.
-- The five individual interview records, or the combined P1–P5 document.
-- One anonymised example showing how a participant account was connected to a finding.
+> “I think it's around seven days, but I'm not completely sure.” — P1, Data Storage
 
-GitHub evidence links can be added after upload. The combined file and its five extracts describe the same interviews and must not be counted twice.
+**File:** [Initial_Interview_P4.md](https://github.com/yenyong1211/YINING_ZHU_Evidence/blob/main/Interview/Initial_Interview_P4.md)
+
+> “I think they're probably stored in the CCTV app.” — P4, Data Storage
+
+P1 expressed uncertainty about retention, while P4 associated the viewing interface with the storage location. These accounts support explaining storage, retention, and the difference between viewing footage and storing it. They do not establish the actual storage configurations of those participants' cameras.
+
+#### 2. Access conditions and being informed matter to users
+
+**File:** [Initial_Interview_P2.md](https://github.com/yenyong1211/YINING_ZHU_Evidence/blob/main/Interview/Initial_Interview_P2.md)
+
+> “Definitely. I think I have the right to know if someone accesses my CCTV recordings.” — P2, Data Access
+
+P2 described technical or security support as a possible reason for company access, but also expected a reason, notification, and permission. This informed the need to explain who may access recordings and under which documented conditions. It is an expectation about acceptable access, not verification of a manufacturer's capabilities.
+
+#### 3. Privacy concerns can affect the decision to purchase
+
+**File:** [Initial_Interview_P3.md](https://github.com/yenyong1211/YINING_ZHU_Evidence/blob/main/Interview/Initial_Interview_P3.md)
+
+> “Privacy is probably the biggest reason.” — P3, explaining why they had not purchased a camera
+
+P3 wanted the security benefit of CCTV but remained uncertain about access and possible exposure. This account supported exploring privacy information before purchase. It should not be generalised into a claim about how all buyers behave.
+
+#### 4. Clear summaries should preserve differences in user understanding
+
+**File:** [Initial_Interview_P5.md](https://github.com/yenyong1211/YINING_ZHU_Evidence/blob/main/Interview/Initial_Interview_P5.md)
+
+> “I don't want a very long privacy document.” — P5, Transparency Needs
+
+P5 could describe cloud storage and retention while remaining uncertain about company access and remote-viewing pathways. The record also suggests a preference for short setup explanations and plain language. This supported exploring layered information: concise facts first, with details available when needed. Preference for brevity alone does not show that a shorter design improves comprehension.
 
 ### Reflection
 
-The interviews helped focus the problem, but the interpretation needed to remain close to the records. I would improve the process by keeping participant evidence, interpretation, and design implications together during analysis. I would also review which follow-up questions encouraged detailed accounts and which might have suggested an answer.
+The records helped focus the project on specific questions rather than general privacy awareness. Comparing participants also showed why I should retain differences: uncertainty in P4 should not be used to describe P5 as equally unfamiliar with storage. I would improve the analysis by recording participant evidence, interpretation, and design implication together, and by checking questions that may have suggested an answer.
 
 ## Round 2: Follow-up Interviews
 
-### Why further interviews were useful
+**Goal:** Understand current CCTV-app experiences and identify practical difficulties that could inform later design work. These interviews explored existing apps; they did not test the final prototype.
 
-The later interviews explored how people used their existing CCTV apps, what they found difficult, and what privacy information or controls they wanted. This provided a way to investigate practical situations such as sharing, checking notifications, and reviewing activity. These were experience interviews, not a validation of the final prototype.
+**File:** [Interview_2_Questions.md](https://github.com/yenyong1211/YINING_ZHU_Evidence/blob/main/Interview/Interview_2_Questions.md)
 
-### Method and evidence boundaries
+**Interview records:** [P13](https://github.com/yenyong1211/YINING_ZHU_Evidence/blob/main/Interview/CCTV_Interview_P13.md) · [P14](https://github.com/yenyong1211/YINING_ZHU_Evidence/blob/main/Interview/CCTV_Interview_P14.md) · [P18](https://github.com/yenyong1211/YINING_ZHU_Evidence/blob/main/Interview/CCTV_Interview_P18.md)
 
-The later guide asks about everyday usage, positive and negative experiences, privacy and user control, notifications, activity history, and design priorities. The three supplied English documents are lightly edited/paraphrased records. Their wording should not be described as certified verbatim audio transcription.
+### Method and Record Context
 
-There is a numbering discrepancy: filenames 13, 14, and 18 have internal headings 18, 19, and 20 respectively. The Markdown conversions flag both identifiers rather than silently correcting them. Participant identification should be checked before adding quotations or linking a specific statement.
+The follow-up guide asks about daily usage, positive and negative experiences, privacy and user control, notifications, activity history, and design priorities. The English records are edited/paraphrased accounts, so excerpts should be read as wording from those records. I use the identifiers in the currently uploaded Markdown: P13, P14, and P18.
 
-### What the three accounts added
+### Key Findings and Supporting Evidence
 
-| Account, identified by file | Experience described | Design question it raised |
-| --- | --- | --- |
-| CCTV_Interview_13_Transcript | A store user described several cameras and technical sharing or permission settings. | How can permission scope be understandable? The commercial setting should remain separate from household needs. |
-| CCTV_Interview_14_Transcript | A household user described checking a dog and receiving unexpected motion alerts. | How should different event types and uncertain activity be explained? |
-| CCTV_Interview_18_Transcript | A household user described occasional unexplained two-way-talk indicator activity. | Could activity information help investigate unexpected states without implying an intrusion? |
+#### 1. Permission management and activity records can answer different questions
 
-These accounts helped make the design questions more concrete. They do not prove that a privacy incident occurred or that the proposed history interface solves the problem.
+**File:** [CCTV_Interview_P13.md](https://github.com/yenyong1211/YINING_ZHU_Evidence/blob/main/Interview/CCTV_Interview_P13.md)
 
-### Evidence and reflection
+> “I would also like a clear record of account logins, video access, and settings changes.” — P13, Notifications and Activity Information
 
-The three interview records and the follow-up question guide can be linked here after upload. A limitation is that the store account differs from the household context. I would keep these differences visible and test resulting design ideas through independent tasks. The prototype page explains how access history and permission screens explored these questions.
+P13 described technical permission settings and the need for staff to access selected cameras without controlling everything. This supported exploring explicit permission scope and activity records. P13 used CCTV in a store, so detailed staff-access requirements are contextual evidence rather than a universal household need.
+
+#### 2. Unexpected alerts can create uncertainty
+
+**File:** [CCTV_Interview_P14.md](https://github.com/yenyong1211/YINING_ZHU_Evidence/blob/main/Interview/CCTV_Interview_P14.md)
+
+> “These unexpected alerts can be frightening.” — P14, Negative App Experiences
+
+P14 described motion alerts when nobody appeared to be in view. This highlighted the importance of distinguishing movement detection from account or camera access. It does not show that someone accessed the footage or that an interface change can fix detection accuracy.
+
+#### 3. Privacy controls need a discoverable place in the app
+
+**File:** [CCTV_Interview_P18.md](https://github.com/yenyong1211/YINING_ZHU_Evidence/blob/main/Interview/CCTV_Interview_P18.md)
+
+> “I would like privacy controls to be clearly visible on the app’s main page” — P18, Accessing Privacy Functions
+
+P18 also described an occasional unexplained two-way-talk indicator and a preference for short explanations with text and images or icons. These accounts motivated exploring accessible privacy information and clearer activity context. The indicator report is not evidence of an intrusion, and the preferred presentation still requires evaluation.
+
+### Reflection and Connection to Prototyping
+
+The follow-up accounts made the design questions more concrete: where privacy controls should appear, what an activity record should explain, and how permission scope might be represented. A limitation is that the commercial and household contexts differ. I would keep those differences visible and evaluate the resulting interface with independent tasks. The [Prototyping and Testing page](Prototyping-and-Testing) presents the A/B/C tests, Access History UI, and prototype limits.
 
 ## Literature Reading and Its Role
 
