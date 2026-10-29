@@ -1,8 +1,8 @@
-[Home](Home) · [Weekly Studio Reflections](Weekly-Studio-Reflections) · [User Research](User-Research) · [Prototyping and Testing](Prototyping-and-Testing) · [Teamwork, Project Planning, and Collaboration](Teamwork-Project-Planning-and-Collaboration) · [AI Use](AI-Use) · [Ethical Considerations](Ethical-Considerations)
+[Home](Home) · [Weekly Research & Reflection](Weekly-Research-&-Reflection) · [User Research](User-Research) · [Prototyping and Testing](Prototyping-and-Testing) · [Teamwork, Project Planning, and Collaboration](Teamwork-Project-Planning-and-Collaboration) · [AI Use](AI-Use) · [Ethical Considerations](Ethical-Considerations)
 
 ---
 
-# Weekly Studio Reflections
+# Weekly Research & Reflection
 
 This page follows my work and learning from Weeks 2–13. Each week contains three short paragraphs: the work, the developing understanding or feedback, and the reflection or next step. Reflective wording remains a draft for my review. Detailed artefacts and methods are on the thematic pages.
 
