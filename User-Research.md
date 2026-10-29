@@ -1,4 +1,4 @@
-[Home](Home) · [Weekly Research & Reflection](Weekly-Studio-Reflections) · [User Research](User-Research) · [Prototyping and Testing](Prototyping-and-Testing) · [Teamwork, Project Planning, and Collaboration](Teamwork-Project-Planning-and-Collaboration) · [AI Use](AI-Use) · [Ethical Considerations](Ethical-Considerations)
+[Home](Home) · [Weekly Research & Reflection](Weekly-Research-&-Reflection) · [User Research](User-Research) · [Prototyping and Testing](Prototyping-and-Testing) · [Teamwork, Project Planning, and Collaboration](Teamwork-Project-Planning-and-Collaboration) · [AI Use](AI-Use) · [Ethical Considerations](Ethical-Considerations)
 
 ---
 
@@ -130,7 +130,7 @@ A useful literature-reading example should show the source, the relevant concept
 
 The research supported exploring understandable privacy facts, explicit access conditions, and links to practical controls. The next page presents the label concepts, testing process, Access History UI, and limitations of the prototype.
 
-[← Weekly Research & Reflection](Weekly-Studio-Reflections) | [Next: Prototyping and Testing →](Prototyping-and-Testing)
+[← Weekly Research & Reflection](Weekly-Research-&-Reflection) | [Next: Prototyping and Testing →](Prototyping-and-Testing)
 
 ## References
 
