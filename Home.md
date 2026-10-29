@@ -69,7 +69,7 @@ The contribution pages below explain the purpose, method, evidence, and limits o
 
 | Page | Focus |
 | --- | --- |
-| [Weekly Studio Reflections](Weekly-Studio-Reflections) | Weekly development, tutor feedback, and changes in my thinking. |
+| [Weekly Research & Reflection](Weekly-Research-&-Reflection) | Weekly development, tutor feedback, and changes in my thinking. |
 | [User Research](User-Research) | Initial five interviews, three follow-up interviews, findings, and literature reading. |
 | [Prototyping and Testing](Prototyping-and-Testing) | A/B/C concepts, formative testing, Figma UI, Access History, and prototype iteration. |
 | [Teamwork, Project Planning, and Collaboration](Teamwork-Project-Planning-and-Collaboration) | Report integration, coordination, planning, and project communication. |
