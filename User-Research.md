@@ -1,4 +1,4 @@
-[Home](Home) · [Weekly Studio Reflections](Weekly-Studio-Reflections) · [User Research](User-Research) · [Prototyping and Testing](Prototyping-and-Testing) · [Teamwork, Project Planning, and Collaboration](Teamwork-Project-Planning-and-Collaboration) · [AI Use](AI-Use) · [Ethical Considerations](Ethical-Considerations)
+[Home](Home) · [Weekly Research & Reflection](Weekly-Studio-Reflections) · [User Research](User-Research) · [Prototyping and Testing](Prototyping-and-Testing) · [Teamwork, Project Planning, and Collaboration](Teamwork-Project-Planning-and-Collaboration) · [AI Use](AI-Use) · [Ethical Considerations](Ethical-Considerations)
 
 ---
 
@@ -16,9 +16,19 @@ My research examined how people understand home CCTV data practices and how thos
 
 **Interview records:** [P1](https://github.com/yenyong1211/YINING_ZHU_Evidence/blob/main/Interview/Initial_Interview_P1.md) · [P2](https://github.com/yenyong1211/YINING_ZHU_Evidence/blob/main/Interview/Initial_Interview_P2.md) · [P3](https://github.com/yenyong1211/YINING_ZHU_Evidence/blob/main/Interview/Initial_Interview_P3.md) · [P4](https://github.com/yenyong1211/YINING_ZHU_Evidence/blob/main/Interview/Initial_Interview_P4.md) · [P5](https://github.com/yenyong1211/YINING_ZHU_Evidence/blob/main/Interview/Initial_Interview_P5.md)
 
-### My Contribution and Method
+### My Contribution and Methods
 
-I read relevant literature, prepared the interview questions, and conducted five interviews in Week 4. I then organised the findings and contributed to the report in Week 5. The guide covers CCTV use, storage, access, privacy information, trust, transparency needs, and a mental-model activity. Follow-up questions explored the reasons behind participants' answers rather than only recording whether they knew a technical term.
+I read relevant literature, prepared the interview guide, and conducted five interviews in Week 4. I organised the findings and contributed to the report in Week 5. Round 1 combined two complementary methods within the same research sessions.
+
+#### 1. Semi-structured interviews
+
+I used a prepared guide covering CCTV use, storage, access, privacy information, trust, and transparency needs, with follow-up questions to explore the reasons behind answers. This format allowed me to compare common topics while retaining participants' different experiences. It was appropriate for exploring how people understood privacy and why they held particular concerns, rather than measuring how common those views were. This rationale is consistent with Blandford's (2013) discussion of qualitative HCI studies and Tabassum et al.'s (2019) investigation of smart-home data perceptions.
+
+#### 2. Mental-model drawing activity
+
+The guide also included a drawing activity: participants were asked to show how they thought video travelled from a home camera to their phone when viewing remotely. The purpose was to make their understanding of connections and data pathways more explicit, alongside their verbal explanations. Tabassum et al. (2019) similarly combined drawing and interviews to investigate people's mental models of smart-home data practices. This provides methodological context for the activity, rather than evidence that our study replicated their procedure.
+
+**Evidence:** [Interview_1_Questions.md, Section 7](https://github.com/yenyong1211/YINING_ZHU_Evidence/blob/main/Interview/Interview_1_Questions.md) documents the prompt. The [P2 record](https://github.com/yenyong1211/YINING_ZHU_Evidence/blob/main/Interview/Initial_Interview_P2.md) describes difficulty explaining the route, while the [P3 record](https://github.com/yenyong1211/YINING_ZHU_Evidence/blob/main/Interview/Initial_Interview_P3.md) records uncertainty about the cloud or CCTV company's role. These accounts helped identify which parts of the data pathway needed clearer explanation. They describe participants' perceptions, not verified camera architecture. Where a Markdown diagram is a researcher's reconstruction, it should be labelled as such rather than presented as an original participant drawing.
 
 The five records include current users and a potential buyer. Their experiences offer contrasting perspectives, but do not represent all home CCTV users. The excerpts below reproduce wording in the uploaded English records; they are not presented as certified verbatim audio quotations. Researcher commentary and preliminary findings within those files are separate from participant answers.
 
@@ -120,4 +130,16 @@ A useful literature-reading example should show the source, the relevant concept
 
 The research supported exploring understandable privacy facts, explicit access conditions, and links to practical controls. The next page presents the label concepts, testing process, Access History UI, and limitations of the prototype.
 
-[← Weekly Studio Reflections](Weekly-Studio-Reflections) | [Next: Prototyping and Testing →](Prototyping-and-Testing)
+[← Weekly Research & Reflection](Weekly-Studio-Reflections) | [Next: Prototyping and Testing →](Prototyping-and-Testing)
+
+## References
+
+Blandford, A. E. (2013). Semi-structured qualitative studies. In M. Soegaard & R. Dam (Eds.), *The encyclopedia of human-computer interaction*. Interaction Design Foundation. https://discovery.ucl.ac.uk/id/eprint/1436174/
+
+Emami-Naeini, P., Agarwal, Y., Cranor, L. F., & Hibshi, H. (2020). Ask the experts: What should be on an IoT privacy and security label? In *2020 IEEE Symposium on Security and Privacy (SP)* (pp. 447–464). https://doi.org/10.1109/SP40000.2020.00043
+
+Geeng, C., & Roesner, F. (2019). Who's in control? Interactions in multi-user smart homes. In *Proceedings of the 2019 CHI Conference on Human Factors in Computing Systems* (Paper 268, pp. 1–13). https://doi.org/10.1145/3290605.3300498
+
+Manandhar, S., Kafle, K., Andow, B., Singh, K., & Nadkarni, A. (2022). Smart home privacy policies demystified: A study of availability, content, and coverage. In *31st USENIX Security Symposium* (pp. 3521–3538). https://www.usenix.org/conference/usenixsecurity22/presentation/manandhar
+
+Tabassum, M., Kosinski, T., & Lipford, H. R. (2019). “I don't own the data”: End user perceptions of smart home device data practices and risks. In *Fifteenth Symposium on Usable Privacy and Security (SOUPS 2019)* (pp. 435–450). USENIX Association. https://www.usenix.org/conference/soups2019/presentation/tabassum
